@@ -3,11 +3,11 @@ class Solution {
     var minPrice = prices[0]
     var maxProfit = 0
     for i in 1..<prices.count {
-        var currentPrice = prices[i]
+        let currentPrice = prices[i]
         if currentPrice < minPrice {
             minPrice = currentPrice
         }
-        var profit = currentPrice - minPrice
+        let profit = currentPrice - minPrice
         if profit > maxProfit {
             maxProfit = profit
         }
